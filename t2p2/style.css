@@ -1,0 +1,21 @@
+body{
+    display: flex;
+    width: fit-content;
+    height: 100vh;
+    margin: auto;
+
+    flex-direction: column;
+    justify-content: center;
+}
+img{
+    max-width: 200px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    max-width: 200px;
+}
+.box{
+    display: flex;
+    justify-content: center;
+}
